@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" xmlns:ilog.rules.studio.model.query.extractor="http://ilog.rules.studio/model/query/extractor.ecore" rulesetName="DecisionOp" targetRuleProjectName="Exo1">
+  <name>DecisionOp</name>
+  <uuid>1a1efe45-6d30-469b-a4c2-eddd2f0bb090</uuid>
+  <referencedVariables variableName="firstName" variableSetName="greetingsVariables">
+    <variableSet href="../rules/greetingsVariables.var#4b676923-1732-4532-a44e-3bb0a046addd"/>
+  </referencedVariables>
+  <referencedVariables variableName="lastName" variableSetName="greetingsVariables">
+    <variableSet href="../rules/greetingsVariables.var#4b676923-1732-4532-a44e-3bb0a046addd"/>
+  </referencedVariables>
+  <referencedVariables variableName="gender" variableSetName="greetingsVariables">
+    <variableSet href="../rules/greetingsVariables.var#4b676923-1732-4532-a44e-3bb0a046addd"/>
+  </referencedVariables>
+  <referencedVariables variableName="age" variableSetName="greetingsVariables">
+    <variableSet href="../rules/greetingsVariables.var#4b676923-1732-4532-a44e-3bb0a046addd"/>
+  </referencedVariables>
+  <referencedVariables variableName="young" variableSetName="greetingsVariables">
+    <variableSet href="../rules/greetingsVariables.var#4b676923-1732-4532-a44e-3bb0a046addd"/>
+  </referencedVariables>
+  <extractor xsi:type="ilog.rules.studio.model.query.extractor:QueryExtractor" name="DecisionOp_extractor" validator="Default Validator"/>
+  <targetRuleProject href="../../Exo1#54e074f2-2e32-4907-b79c-b800aab8eb92"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

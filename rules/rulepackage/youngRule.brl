@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>youngRule</name>
+  <uuid>d59e149b-e357-4e72-9e82-371ff89c1752</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[if age is more than 18 
+then set young to false;
+	 print ("NOT YOUNG");
+	 else print("YOUNG");]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

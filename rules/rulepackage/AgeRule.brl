@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>AgeRule</name>
+  <uuid>b22e1997-185d-4cd9-8741-34c86c08a8fc</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[if age is more than 18 then print("Majeur"); else print("Mineur");]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

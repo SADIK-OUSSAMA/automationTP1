@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.base:VariableSet xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.base="http://ilog.rules.studio/model/base.ecore">
+  <name>greetingsVariables</name>
+  <uuid>4b676923-1732-4532-a44e-3bb0a046addd</uuid>
+  <variables name="firstName" type="java.lang.String" initialValue="" verbalization="firstName"/>
+  <variables name="lastName" type="java.lang.String" initialValue="" verbalization="lastName"/>
+  <variables name="gender" type="java.lang.String" initialValue="" verbalization="gender"/>
+  <variables name="age" type="int" initialValue="" verbalization="age"/>
+  <variables name="young" type="boolean" initialValue="" verbalization="young"/>
+</ilog.rules.studio.model.base:VariableSet>
